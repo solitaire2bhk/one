@@ -13,11 +13,7 @@
 		<sonar.host.url>http://18.181.164.81:9000/</sonar.host.url>
 	</properties>
 	<dependencies>
-		<dependency>
-			<groupId>com.razorpay</groupId>
-			<artifactId>razorpay-java</artifactId>
-			<version>1.4.11</version>
-		</dependency>
+
 		<dependency>
 			<groupId>junit</groupId>
 			<artifactId>junit</artifactId>
