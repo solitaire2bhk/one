@@ -75,7 +75,7 @@
   </style>
 </head>
 <body>
-  <div class="announcement">Complimentary delivery on orders over <strong>$75</strong> &nbsp;·&nbsp; Thoughtful finds, delivered to you</div>
+  <div class="announcement"><strong>WELCOME OFFER: 50% OFF YOUR FIRST ORDER</strong> &nbsp;·&nbsp; Use code <strong>FIRST50</strong> at checkout &nbsp;·&nbsp; Complimentary delivery on orders over $75</div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-n"></i></span>NEXUS<span>MALL</span></a>
