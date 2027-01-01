@@ -75,7 +75,7 @@
   </style>
 </head>
 <body>
-  <div class="announcement"><strong>EXCLUSIVE OFFER: 90% OFF YOUR 2ND ORDER</strong> &nbsp;·&nbsp; Shop again and save big at NexusMallShop</div>
+  <div class="announcement"><strong>EXCLUSIVE OFFER: 70% OFF YOUR 2ND ORDER</strong> &nbsp;·&nbsp; Shop again and save big at NexusMallShop</div>
   <header class="site-header">
     <div class="container header-inner">
       <a class="brand" href="#home"><span class="brand-mark"><i class="fa-solid fa-n"></i></span>NEXUS<span>MALL</span></a>
